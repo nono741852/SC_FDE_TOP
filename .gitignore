@@ -1,0 +1,9 @@
+*.log
+*.jou
+*.str
+*.wcfg
+SC_FDE_TOP.cache/
+SC_FDE_TOP.gen/
+SC_FDE_TOP.hw/
+SC_FDE_TOP.ip_user_files/
+SC_FDE_TOP.sim/

@@ -1,0 +1,966 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Wed Jan 14 20:21:10 2026
+# Process ID: 42848
+# Current directory: C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2
+# Command line: vivado.exe -log SC_FDE_TOP.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source SC_FDE_TOP.tcl
+# Log file: C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/SC_FDE_TOP.vds
+# Journal file: C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2\vivado.jou
+#-----------------------------------------------------------
+source SC_FDE_TOP.tcl -notrace
+Command: synth_design -top SC_FDE_TOP -part xc7a200tsbg484-2 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Device 21-403] Loading part xc7a200tsbg484-2
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 29780 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 751.480 ; gain = 178.121
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'SC_FDE_TOP' [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.v:23]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.v:652]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.v:653]
+INFO: [Synth 8-6157] synthesizing module 'data_ow' [C:/Verilogprj/SC_FDE_TOP/data_ow.v:23]
+INFO: [Synth 8-6157] synthesizing module 'fifo_ow256' [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/fifo_ow256_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'fifo_ow256' (1#1) [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/fifo_ow256_stub.v:6]
+WARNING: [Synth 8-7023] instance 'fifo_pilot_ow1i' of module 'fifo_ow256' has 11 connections declared, but only 9 given [C:/Verilogprj/SC_FDE_TOP/data_ow.v:56]
+WARNING: [Synth 8-7023] instance 'fifo_pilot_ow1q' of module 'fifo_ow256' has 11 connections declared, but only 9 given [C:/Verilogprj/SC_FDE_TOP/data_ow.v:74]
+WARNING: [Synth 8-7023] instance 'fifo_pilot_ow2i' of module 'fifo_ow256' has 11 connections declared, but only 9 given [C:/Verilogprj/SC_FDE_TOP/data_ow.v:92]
+WARNING: [Synth 8-7023] instance 'fifo_pilot_ow2q' of module 'fifo_ow256' has 11 connections declared, but only 9 given [C:/Verilogprj/SC_FDE_TOP/data_ow.v:110]
+INFO: [Synth 8-6155] done synthesizing module 'data_ow' (2#1) [C:/Verilogprj/SC_FDE_TOP/data_ow.v:23]
+WARNING: [Synth 8-7023] instance 'fifo_data_ow1i' of module 'fifo_ow256' has 11 connections declared, but only 9 given [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.v:113]
+WARNING: [Synth 8-7023] instance 'fifo_data_ow1q' of module 'fifo_ow256' has 11 connections declared, but only 9 given [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.v:128]
+WARNING: [Synth 8-7023] instance 'fifo_data_ow2i' of module 'fifo_ow256' has 11 connections declared, but only 9 given [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.v:144]
+WARNING: [Synth 8-7023] instance 'fifo_data_ow2q' of module 'fifo_ow256' has 11 connections declared, but only 9 given [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.v:159]
+INFO: [Synth 8-6157] synthesizing module 'Noise_Estimate' [C:/Verilogprj/SC_FDE_TOP/Noise_Estimate.v:23]
+INFO: [Synth 8-6157] synthesizing module 'ComMul_EstNoise' [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/ComMul_EstNoise_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ComMul_EstNoise' (3#1) [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/ComMul_EstNoise_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Noise_Estimate' (4#1) [C:/Verilogprj/SC_FDE_TOP/Noise_Estimate.v:23]
+INFO: [Synth 8-6157] synthesizing module 'fft_256' [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/fft_256_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'fft_256' (5#1) [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/fft_256_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ifft_256' [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/ifft_256_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ifft_256' (6#1) [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/ifft_256_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'RAM_ChnEst_MMSE' [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/RAM_ChnEst_MMSE_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'RAM_ChnEst_MMSE' (7#1) [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/RAM_ChnEst_MMSE_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'Chn_Estimate' [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:23]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:1168]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:1169]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:1170]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:1171]
+INFO: [Synth 8-6157] synthesizing module 'fft_pilot_real' [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/fft_pilot_real_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'fft_pilot_real' (8#1) [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/fft_pilot_real_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'fft_pilot_imag' [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/fft_pilot_imag_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'fft_pilot_imag' (9#1) [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/fft_pilot_imag_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'abs_pilot2' [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/abs_pilot2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'abs_pilot2' (10#1) [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/abs_pilot2_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'MUL_FDE' [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/MUL_FDE_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'MUL_FDE' (11#1) [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/MUL_FDE_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'divider_ChnEst' [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/divider_ChnEst_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'divider_ChnEst' (12#1) [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/divider_ChnEst_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ApproxAbs_18bit' [C:/Verilogprj/SC_FDE_TOP/ApproxAbs_18bit.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'ApproxAbs_18bit' (13#1) [C:/Verilogprj/SC_FDE_TOP/ApproxAbs_18bit.v:23]
+INFO: [Synth 8-6157] synthesizing module 'squ_abs_ZF' [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/squ_abs_ZF_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'squ_abs_ZF' (14#1) [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/squ_abs_ZF_stub.v:6]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:1181]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:1182]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:1185]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:1186]
+WARNING: [Synth 8-6014] Unused sequential element ChnEst_ZF_nd_d1_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:891]
+WARNING: [Synth 8-6014] Unused sequential element ChnEst_ZF_nd_d2_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:892]
+WARNING: [Synth 8-6014] Unused sequential element ChnEst_ZF_nd_d3_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:893]
+WARNING: [Synth 8-6014] Unused sequential element ChnEst_ZF_nd_d4_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:894]
+WARNING: [Synth 8-6014] Unused sequential element ChnEst_ZF_nd_d5_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:895]
+WARNING: [Synth 8-6014] Unused sequential element ChnEst_ZF_nd_d6_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:896]
+WARNING: [Synth 8-6014] Unused sequential element ChnEst_ZF_nd_d7_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:897]
+WARNING: [Synth 8-6014] Unused sequential element ChnEst_ZF_nd_d8_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:898]
+WARNING: [Synth 8-6014] Unused sequential element ChnEst_ZF_nd_d9_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:899]
+WARNING: [Synth 8-6014] Unused sequential element handle01_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:1181]
+WARNING: [Synth 8-6014] Unused sequential element handle02_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:1182]
+WARNING: [Synth 8-6014] Unused sequential element handle03_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:1185]
+WARNING: [Synth 8-6014] Unused sequential element handle04_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:1186]
+INFO: [Synth 8-6155] done synthesizing module 'Chn_Estimate' (15#1) [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:23]
+INFO: [Synth 8-6157] synthesizing module 'data_equalizer' [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:23]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:604]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:605]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:606]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:607]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:608]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:609]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:610]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:611]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:612]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:613]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:615]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:616]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:617]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:618]
+INFO: [Synth 8-6157] synthesizing module 'SC_FDE_commul' [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/SC_FDE_commul_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'SC_FDE_commul' (16#1) [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/.Xil/Vivado-42848-DESKTOP-GPAUTVJ/realtime/SC_FDE_commul_stub.v:6]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:627]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:628]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:629]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:630]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:633]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:634]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:637]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:638]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:641]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:642]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:645]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:646]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:649]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:650]
+WARNING: [Synth 8-6014] Unused sequential element handle01_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:627]
+WARNING: [Synth 8-6014] Unused sequential element handle02_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:628]
+WARNING: [Synth 8-6014] Unused sequential element handle03_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:629]
+WARNING: [Synth 8-6014] Unused sequential element handle04_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:630]
+WARNING: [Synth 8-6014] Unused sequential element handle05_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:633]
+WARNING: [Synth 8-6014] Unused sequential element handle06_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:634]
+WARNING: [Synth 8-6014] Unused sequential element handle07_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:637]
+WARNING: [Synth 8-6014] Unused sequential element handle08_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:638]
+WARNING: [Synth 8-6014] Unused sequential element handle09_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:641]
+WARNING: [Synth 8-6014] Unused sequential element handle10_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:642]
+WARNING: [Synth 8-6014] Unused sequential element handle11_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:645]
+WARNING: [Synth 8-6014] Unused sequential element handle12_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:646]
+WARNING: [Synth 8-6014] Unused sequential element handle13_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:649]
+WARNING: [Synth 8-6014] Unused sequential element handle14_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:650]
+INFO: [Synth 8-6155] done synthesizing module 'data_equalizer' (17#1) [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/imports/new/data_equalizer.v:23]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.v:678]
+WARNING: [Synth 8-639] system function call 'fopen' not supported [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.v:679]
+WARNING: [Synth 8-6014] Unused sequential element handle09_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.v:678]
+WARNING: [Synth 8-6014] Unused sequential element handle10_reg was removed.  [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.v:679]
+INFO: [Synth 8-6155] done synthesizing module 'SC_FDE_TOP' (18#1) [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.v:23]
+WARNING: [Synth 8-3331] design data_equalizer has unconnected port ifft_index[7]
+WARNING: [Synth 8-3331] design data_equalizer has unconnected port ifft_index[6]
+WARNING: [Synth 8-3331] design data_equalizer has unconnected port ifft_index[5]
+WARNING: [Synth 8-3331] design data_equalizer has unconnected port ifft_index[4]
+WARNING: [Synth 8-3331] design data_equalizer has unconnected port ifft_index[3]
+WARNING: [Synth 8-3331] design data_equalizer has unconnected port ifft_index[2]
+WARNING: [Synth 8-3331] design data_equalizer has unconnected port ifft_index[1]
+WARNING: [Synth 8-3331] design data_equalizer has unconnected port ifft_index[0]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port nd_EstNoise
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[27]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[26]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[25]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[24]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[23]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[22]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[21]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[20]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[19]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[18]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[17]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[16]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[15]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[14]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[13]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[12]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[11]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[10]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[9]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[8]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[7]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[6]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[5]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[4]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[3]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[2]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[1]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[0]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_i[7]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_i[6]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_i[5]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_i[4]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_i[3]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_i[2]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_i[1]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_i[0]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_q[7]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_q[6]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_q[5]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_q[4]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_q[3]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_q[2]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_q[1]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port ifft_out_q[0]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 820.383 ; gain = 247.023
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:01 ; elapsed = 00:00:03 . Memory (MB): peak = 820.383 ; gain = 247.023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:01 ; elapsed = 00:00:03 . Memory (MB): peak = 820.383 ; gain = 247.023
+---------------------------------------------------------------------------------
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/SC_FDE_commul/SC_FDE_commul/SC_FDE_commul_in_context.xdc] for cell 'data_equalizer_djy/SC_FDE_commul'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/SC_FDE_commul/SC_FDE_commul/SC_FDE_commul_in_context.xdc] for cell 'data_equalizer_djy/SC_FDE_commul'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/squ_abs_ZF/squ_abs_ZF/squ_abs_ZF_in_context.xdc] for cell 'Chn_Estimate_djy/squ_abs_ZF1'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/squ_abs_ZF/squ_abs_ZF/squ_abs_ZF_in_context.xdc] for cell 'Chn_Estimate_djy/squ_abs_ZF1'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/divider_ChnEst/divider_ChnEst/divider_ChnEst_in_context.xdc] for cell 'Chn_Estimate_djy/divider_ChnEst_i'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/divider_ChnEst/divider_ChnEst/divider_ChnEst_in_context.xdc] for cell 'Chn_Estimate_djy/divider_ChnEst_i'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/divider_ChnEst/divider_ChnEst/divider_ChnEst_in_context.xdc] for cell 'Chn_Estimate_djy/divider_ChnEst_q'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/divider_ChnEst/divider_ChnEst/divider_ChnEst_in_context.xdc] for cell 'Chn_Estimate_djy/divider_ChnEst_q'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/MUL_FDE/MUL_FDE/MUL_FDE_in_context.xdc] for cell 'Chn_Estimate_djy/ChnEst_comdiv_ac'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/MUL_FDE/MUL_FDE/MUL_FDE_in_context.xdc] for cell 'Chn_Estimate_djy/ChnEst_comdiv_ac'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/MUL_FDE/MUL_FDE/MUL_FDE_in_context.xdc] for cell 'Chn_Estimate_djy/ChnEst_comdiv_bd'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/MUL_FDE/MUL_FDE/MUL_FDE_in_context.xdc] for cell 'Chn_Estimate_djy/ChnEst_comdiv_bd'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/MUL_FDE/MUL_FDE/MUL_FDE_in_context.xdc] for cell 'Chn_Estimate_djy/ChnEst_comdiv_bc'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/MUL_FDE/MUL_FDE/MUL_FDE_in_context.xdc] for cell 'Chn_Estimate_djy/ChnEst_comdiv_bc'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/MUL_FDE/MUL_FDE/MUL_FDE_in_context.xdc] for cell 'Chn_Estimate_djy/ChnEst_comdiv_ad'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/MUL_FDE/MUL_FDE/MUL_FDE_in_context.xdc] for cell 'Chn_Estimate_djy/ChnEst_comdiv_ad'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/RAM_ChnEst_MMSE/RAM_ChnEst_MMSE/RAM_ChnEst_MMSE_in_context.xdc] for cell 'RAM_ChnEst_MMSE'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/RAM_ChnEst_MMSE/RAM_ChnEst_MMSE/RAM_ChnEst_MMSE_in_context.xdc] for cell 'RAM_ChnEst_MMSE'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/ifft_256/ifft_256/ifft_256_in_context.xdc] for cell 'ifft_256'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/ifft_256/ifft_256/ifft_256_in_context.xdc] for cell 'ifft_256'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fft_256/fft_256/fft_256_in_context.xdc] for cell 'fft_256'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fft_256/fft_256/fft_256_in_context.xdc] for cell 'fft_256'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/ip/ComMul_EstNoise/ComMul_EstNoise/ComMul_EstNoise_in_context.xdc] for cell 'Noise_Estimate_djy/ComMul_EstNoise'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/sources_1/ip/ComMul_EstNoise/ComMul_EstNoise/ComMul_EstNoise_in_context.xdc] for cell 'Noise_Estimate_djy/ComMul_EstNoise'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'data_ow_djy/fifo_pilot_ow1i'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'data_ow_djy/fifo_pilot_ow1i'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'data_ow_djy/fifo_pilot_ow1q'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'data_ow_djy/fifo_pilot_ow1q'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'data_ow_djy/fifo_pilot_ow2i'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'data_ow_djy/fifo_pilot_ow2i'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'data_ow_djy/fifo_pilot_ow2q'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'data_ow_djy/fifo_pilot_ow2q'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'fifo_data_ow1i'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'fifo_data_ow1i'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'fifo_data_ow1q'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'fifo_data_ow1q'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'fifo_data_ow2i'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'fifo_data_ow2i'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'fifo_data_ow2q'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fifo_ow256/fifo_ow256/fifo_ow256_in_context.xdc] for cell 'fifo_data_ow2q'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/abs_pilot2/abs_pilot2/abs_pilot2_in_context.xdc] for cell 'Chn_Estimate_djy/abs_pilot2'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/abs_pilot2/abs_pilot2/abs_pilot2_in_context.xdc] for cell 'Chn_Estimate_djy/abs_pilot2'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fft_pilot_real/fft_pilot_real/fft_pilot_real_in_context.xdc] for cell 'Chn_Estimate_djy/fft_pilot_real'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fft_pilot_real/fft_pilot_real/fft_pilot_real_in_context.xdc] for cell 'Chn_Estimate_djy/fft_pilot_real'
+Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fft_pilot_imag/fft_pilot_imag/fft_pilot_imag_in_context.xdc] for cell 'Chn_Estimate_djy/fft_pilot_imag'
+Finished Parsing XDC File [c:/Verilogprj/SC_FDE_TOP/ip/fft_pilot_imag/fft_pilot_imag/fft_pilot_imag_in_context.xdc] for cell 'Chn_Estimate_djy/fft_pilot_imag'
+Parsing XDC File [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/constrs_1/new/SC_FDE_TOP.xdc]
+Finished Parsing XDC File [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.srcs/constrs_1/new/SC_FDE_TOP.xdc]
+Parsing XDC File [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/dont_touch.xdc]
+Finished Parsing XDC File [C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 953.516 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.031 . Memory (MB): peak = 957.379 ; gain = 3.863
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 957.379 ; gain = 384.020
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a200tsbg484-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 957.379 ; gain = 384.020
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property DONT_TOUCH = true for data_equalizer_djy/SC_FDE_commul. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for Chn_Estimate_djy/squ_abs_ZF1. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for Chn_Estimate_djy/divider_ChnEst_i. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for Chn_Estimate_djy/divider_ChnEst_q. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for Chn_Estimate_djy/ChnEst_comdiv_ac. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for Chn_Estimate_djy/ChnEst_comdiv_ad. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for Chn_Estimate_djy/ChnEst_comdiv_bc. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for Chn_Estimate_djy/ChnEst_comdiv_bd. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RAM_ChnEst_MMSE. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for ifft_256. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for fft_256. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for Noise_Estimate_djy/ComMul_EstNoise. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for fifo_data_ow1i. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for fifo_data_ow1q. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for fifo_data_ow2i. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for fifo_data_ow2q. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for data_ow_djy/fifo_pilot_ow1i. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for data_ow_djy/fifo_pilot_ow1q. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for data_ow_djy/fifo_pilot_ow2i. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for data_ow_djy/fifo_pilot_ow2q. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for Chn_Estimate_djy/abs_pilot2. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for Chn_Estimate_djy/fft_pilot_real. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for Chn_Estimate_djy/fft_pilot_imag. (constraint file  auto generated constraint, line ).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 957.379 ; gain = 384.020
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_ow_reg' in module 'data_ow'
+INFO: [Synth 8-802] inferred FSM for state register 'state_pilot_reg' in module 'data_ow'
+INFO: [Synth 8-5587] ROM size for "flag_pilot" is below threshold of ROM address width. It will be mapped to LUTs
+INFO: [Synth 8-5587] ROM size for "flag_dataow" is below threshold of ROM address width. It will be mapped to LUTs
+INFO: [Synth 8-5587] ROM size for "wr_en_pilot1" is below threshold of ROM address width. It will be mapped to LUTs
+INFO: [Synth 8-5587] ROM size for "wr_en_data1" is below threshold of ROM address width. It will be mapped to LUTs
+INFO: [Synth 8-4471] merging register 'comdiv_bc_b_reg[13:0]' into 'comdiv_bd_b_reg[13:0]' [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:134]
+INFO: [Synth 8-4471] merging register 'comdiv_bc_c_reg[7:0]' into 'comdiv_ac_c_reg[7:0]' [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:135]
+INFO: [Synth 8-4471] merging register 'comdiv_ad_a_reg[13:0]' into 'comdiv_ac_a_reg[13:0]' [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:144]
+INFO: [Synth 8-4471] merging register 'comdiv_ad_d_reg[7:0]' into 'comdiv_bd_d_reg[7:0]' [C:/Verilogprj/SC_FDE_TOP/Chn_Estimate.v:145]
+INFO: [Synth 8-802] inferred FSM for state register 'state_flag_overflow1_reg' in module 'Chn_Estimate'
+INFO: [Synth 8-802] inferred FSM for state register 'state_pilot_fft_reg' in module 'Chn_Estimate'
+INFO: [Synth 8-802] inferred FSM for state register 'state_pilot_ifft_reg' in module 'Chn_Estimate'
+INFO: [Synth 8-802] inferred FSM for state register 'state_pilot_div_reg' in module 'Chn_Estimate'
+INFO: [Synth 8-5587] ROM size for "fft_in_i" is below threshold of ROM address width. It will be mapped to LUTs
+INFO: [Synth 8-5587] ROM size for "addr_fft_piloti" is below threshold of ROM address width. It will be mapped to LUTs
+INFO: [Synth 8-5546] ROM "comdiv_ac_a" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5587] ROM size for "nd_comdiv_mulin" is below threshold of ROM address width. It will be mapped to LUTs
+INFO: [Synth 8-5546] ROM "ChnEst_ZF_nd" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5587] ROM size for "flagoverflow_ifftzero_29to17i" is below threshold of ROM address width. It will be mapped to LUTs
+INFO: [Synth 8-5587] ROM size for "flag_ChnEstFFT_done" is below threshold of ROM address width. It will be mapped to LUTs
+INFO: [Synth 8-802] inferred FSM for state register 'state_fftin_reg' in module 'data_equalizer'
+INFO: [Synth 8-802] inferred FSM for state register 'state_fftout_reg' in module 'data_equalizer'
+INFO: [Synth 8-5544] ROM "cnt_256" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "fft_in_i" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                        000000001 |                            00000
+                 iSTATE7 |                        000000010 |                            00001
+                 iSTATE6 |                        000000100 |                            00010
+                 iSTATE4 |                        000001000 |                            00011
+                 iSTATE5 |                        000010000 |                            00100
+                 iSTATE3 |                        000100000 |                            00101
+                 iSTATE2 |                        001000000 |                            00110
+                 iSTATE0 |                        010000000 |                            11111
+                 iSTATE1 |                        100000000 |                            00111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_ow_reg' using encoding 'one-hot' in module 'data_ow'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 |                              000
+                 iSTATE0 |                               01 |                              001
+                 iSTATE1 |                               10 |                              010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_pilot_reg' using encoding 'sequential' in module 'data_ow'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE1 |                               00 |                               00
+                  iSTATE |                               01 |                               01
+                 iSTATE0 |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_flag_overflow1_reg' using encoding 'sequential' in module 'Chn_Estimate'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                             0000 |                            00000
+                 iSTATE7 |                             0001 |                            00001
+                 iSTATE6 |                             0010 |                            00010
+                 iSTATE4 |                             0011 |                            00011
+                 iSTATE5 |                             0100 |                            00100
+                 iSTATE3 |                             0101 |                            00101
+                 iSTATE1 |                             0110 |                            00110
+                 iSTATE0 |                             0111 |                            00111
+                 iSTATE2 |                             1000 |                            01000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_pilot_fft_reg' using encoding 'sequential' in module 'Chn_Estimate'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE1 |                               00 |                               00
+                  iSTATE |                               01 |                               01
+                 iSTATE0 |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_pilot_ifft_reg' using encoding 'sequential' in module 'Chn_Estimate'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE3 |                              000 |                            00000
+                  iSTATE |                              001 |                            00001
+                 iSTATE0 |                              010 |                            00010
+                 iSTATE1 |                              011 |                            00011
+                 iSTATE2 |                              100 |                            00100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_pilot_div_reg' using encoding 'sequential' in module 'Chn_Estimate'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE3 |                             0000 |                             0000
+                 iSTATE2 |                             0001 |                             0001
+                 iSTATE1 |                             0010 |                             0010
+                  iSTATE |                             0011 |                             0011
+                 iSTATE0 |                             0100 |                             0100
+                 iSTATE7 |                             0101 |                             0101
+                 iSTATE5 |                             0110 |                             0110
+                 iSTATE4 |                             0111 |                             0111
+                 iSTATE6 |                             1000 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_fftin_reg' using encoding 'sequential' in module 'data_equalizer'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 |                               00
+                 iSTATE2 |                               01 |                               01
+                 iSTATE0 |                               10 |                               10
+                 iSTATE1 |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_fftout_reg' using encoding 'sequential' in module 'data_equalizer'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:07 . Memory (MB): peak = 957.379 ; gain = 384.020
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     31 Bit       Adders := 1     
+	   3 Input     26 Bit       Adders := 2     
+	   2 Input     23 Bit       Adders := 1     
+	   3 Input     23 Bit       Adders := 1     
+	   2 Input     19 Bit       Adders := 1     
+	   3 Input     18 Bit       Adders := 1     
+	   2 Input     18 Bit       Adders := 1     
+	   3 Input     11 Bit       Adders := 2     
+	   2 Input     11 Bit       Adders := 2     
+	   2 Input      8 Bit       Adders := 8     
+	   2 Input      6 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	               34 Bit    Registers := 2     
+	               31 Bit    Registers := 1     
+	               29 Bit    Registers := 2     
+	               28 Bit    Registers := 4     
+	               26 Bit    Registers := 6     
+	               23 Bit    Registers := 2     
+	               22 Bit    Registers := 1     
+	               20 Bit    Registers := 8     
+	               19 Bit    Registers := 2     
+	               18 Bit    Registers := 32    
+	               17 Bit    Registers := 6     
+	               16 Bit    Registers := 4     
+	               14 Bit    Registers := 2     
+	               11 Bit    Registers := 6     
+	               10 Bit    Registers := 17    
+	                8 Bit    Registers := 10    
+	                6 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 68    
++---Muxes : 
+	   2 Input     34 Bit        Muxes := 6     
+	   5 Input     34 Bit        Muxes := 2     
+	   2 Input     28 Bit        Muxes := 5     
+	   3 Input     28 Bit        Muxes := 1     
+	   5 Input     28 Bit        Muxes := 1     
+	   2 Input     27 Bit        Muxes := 3     
+	   3 Input     26 Bit        Muxes := 2     
+	   4 Input     26 Bit        Muxes := 2     
+	   2 Input     22 Bit        Muxes := 1     
+	   3 Input     20 Bit        Muxes := 6     
+	   2 Input     20 Bit        Muxes := 12    
+	   4 Input     20 Bit        Muxes := 2     
+	   2 Input     19 Bit        Muxes := 1     
+	   2 Input     18 Bit        Muxes := 8     
+	   9 Input     18 Bit        Muxes := 2     
+	   2 Input     17 Bit        Muxes := 12    
+	   3 Input     17 Bit        Muxes := 2     
+	   9 Input     17 Bit        Muxes := 4     
+	   4 Input     17 Bit        Muxes := 2     
+	   2 Input     16 Bit        Muxes := 4     
+	   3 Input     16 Bit        Muxes := 2     
+	   2 Input     15 Bit        Muxes := 6     
+	   2 Input     14 Bit        Muxes := 2     
+	   2 Input     11 Bit        Muxes := 4     
+	   3 Input     10 Bit        Muxes := 1     
+	   2 Input     10 Bit        Muxes := 12    
+	   9 Input      9 Bit        Muxes := 1     
+	   2 Input      9 Bit        Muxes := 16    
+	   2 Input      8 Bit        Muxes := 13    
+	   9 Input      8 Bit        Muxes := 4     
+	   3 Input      8 Bit        Muxes := 1     
+	   5 Input      8 Bit        Muxes := 1     
+	   2 Input      6 Bit        Muxes := 1     
+	   9 Input      6 Bit        Muxes := 1     
+	   9 Input      4 Bit        Muxes := 3     
+	   2 Input      4 Bit        Muxes := 17    
+	   5 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 5     
+	   3 Input      2 Bit        Muxes := 3     
+	   2 Input      2 Bit        Muxes := 14    
+	   4 Input      2 Bit        Muxes := 3     
+	   2 Input      1 Bit        Muxes := 37    
+	   9 Input      1 Bit        Muxes := 33    
+	   3 Input      1 Bit        Muxes := 13    
+	   5 Input      1 Bit        Muxes := 3     
+	   4 Input      1 Bit        Muxes := 9     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module SC_FDE_TOP 
+Detailed RTL Component Info : 
++---Registers : 
+	               20 Bit    Registers := 2     
+	               17 Bit    Registers := 2     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   4 Input     20 Bit        Muxes := 2     
+	   2 Input     20 Bit        Muxes := 4     
+	   4 Input     17 Bit        Muxes := 2     
+	   2 Input     17 Bit        Muxes := 4     
+	   2 Input      2 Bit        Muxes := 2     
+	   4 Input      2 Bit        Muxes := 2     
+	   4 Input      1 Bit        Muxes := 8     
+	   2 Input      1 Bit        Muxes := 4     
+Module data_ow 
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     11 Bit       Adders := 2     
+	   2 Input     11 Bit       Adders := 2     
+	   2 Input      8 Bit       Adders := 2     
+	   2 Input      6 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	               11 Bit    Registers := 4     
+	               10 Bit    Registers := 12    
+	                8 Bit    Registers := 2     
+	                6 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 9     
++---Muxes : 
+	   9 Input      9 Bit        Muxes := 1     
+	   2 Input      9 Bit        Muxes := 15    
+	   2 Input      8 Bit        Muxes := 3     
+	   9 Input      8 Bit        Muxes := 1     
+	   3 Input      8 Bit        Muxes := 1     
+	   2 Input      6 Bit        Muxes := 1     
+	   9 Input      6 Bit        Muxes := 1     
+	   9 Input      4 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 3     
+	   9 Input      1 Bit        Muxes := 16    
+	   3 Input      1 Bit        Muxes := 4     
+Module Noise_Estimate 
+Detailed RTL Component Info : 
++---Registers : 
+	               28 Bit    Registers := 2     
+	               10 Bit    Registers := 3     
+	                1 Bit    Registers := 9     
++---Muxes : 
+	   3 Input     10 Bit        Muxes := 1     
+	   2 Input      9 Bit        Muxes := 1     
+	   3 Input      1 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 4     
+Module ApproxAbs_18bit 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     19 Bit       Adders := 1     
+	   3 Input     18 Bit       Adders := 1     
++---Registers : 
+	               19 Bit    Registers := 2     
+	               18 Bit    Registers := 12    
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input     19 Bit        Muxes := 1     
+	   2 Input     18 Bit        Muxes := 4     
+	   2 Input      1 Bit        Muxes := 2     
+Module Chn_Estimate 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     31 Bit       Adders := 1     
+	   3 Input     26 Bit       Adders := 2     
+	   2 Input     23 Bit       Adders := 1     
+	   3 Input     23 Bit       Adders := 1     
+	   2 Input     18 Bit       Adders := 1     
+	   2 Input      8 Bit       Adders := 4     
++---Registers : 
+	               34 Bit    Registers := 2     
+	               31 Bit    Registers := 1     
+	               28 Bit    Registers := 2     
+	               26 Bit    Registers := 4     
+	               23 Bit    Registers := 2     
+	               22 Bit    Registers := 1     
+	               20 Bit    Registers := 2     
+	               18 Bit    Registers := 20    
+	               17 Bit    Registers := 2     
+	               14 Bit    Registers := 2     
+	                8 Bit    Registers := 6     
+	                1 Bit    Registers := 23    
++---Muxes : 
+	   2 Input     34 Bit        Muxes := 6     
+	   5 Input     34 Bit        Muxes := 2     
+	   2 Input     28 Bit        Muxes := 5     
+	   3 Input     28 Bit        Muxes := 1     
+	   5 Input     28 Bit        Muxes := 1     
+	   2 Input     27 Bit        Muxes := 3     
+	   3 Input     26 Bit        Muxes := 2     
+	   2 Input     22 Bit        Muxes := 1     
+	   3 Input     20 Bit        Muxes := 4     
+	   2 Input     20 Bit        Muxes := 4     
+	   2 Input     18 Bit        Muxes := 4     
+	   9 Input     18 Bit        Muxes := 2     
+	   2 Input     17 Bit        Muxes := 8     
+	   3 Input     17 Bit        Muxes := 2     
+	   9 Input     17 Bit        Muxes := 2     
+	   2 Input     14 Bit        Muxes := 2     
+	   2 Input      8 Bit        Muxes := 8     
+	   9 Input      8 Bit        Muxes := 2     
+	   5 Input      8 Bit        Muxes := 1     
+	   9 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 9     
+	   5 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 5     
+	   3 Input      2 Bit        Muxes := 2     
+	   2 Input      2 Bit        Muxes := 6     
+	   2 Input      1 Bit        Muxes := 12    
+	   3 Input      1 Bit        Muxes := 8     
+	   9 Input      1 Bit        Muxes := 12    
+	   5 Input      1 Bit        Muxes := 3     
+Module data_equalizer 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      8 Bit       Adders := 2     
++---Registers : 
+	               29 Bit    Registers := 2     
+	               26 Bit    Registers := 2     
+	               20 Bit    Registers := 4     
+	               17 Bit    Registers := 2     
+	               16 Bit    Registers := 4     
+	               11 Bit    Registers := 2     
+	               10 Bit    Registers := 2     
+	                8 Bit    Registers := 2     
+	                1 Bit    Registers := 17    
++---Muxes : 
+	   4 Input     26 Bit        Muxes := 2     
+	   2 Input     20 Bit        Muxes := 4     
+	   3 Input     20 Bit        Muxes := 2     
+	   9 Input     17 Bit        Muxes := 2     
+	   2 Input     16 Bit        Muxes := 4     
+	   3 Input     16 Bit        Muxes := 2     
+	   2 Input     15 Bit        Muxes := 6     
+	   2 Input     11 Bit        Muxes := 4     
+	   2 Input     10 Bit        Muxes := 12    
+	   2 Input      8 Bit        Muxes := 2     
+	   9 Input      8 Bit        Muxes := 1     
+	   9 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 8     
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 4     
+	   2 Input      1 Bit        Muxes := 12    
+	   9 Input      1 Bit        Muxes := 5     
+	   4 Input      1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 740 (col length:100)
+BRAMs: 730 (col length: RAMB18 100 RAMB36 50)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port nd_EstNoise
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[27]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[26]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[25]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[24]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[23]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[22]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[21]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[20]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[19]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[18]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[17]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[16]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[15]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[14]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[13]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[12]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[11]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[10]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[9]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[8]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[7]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[6]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[5]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[4]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[3]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[2]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[1]
+WARNING: [Synth 8-3331] design Chn_Estimate has unconnected port EstNoise_q[0]
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/ApproxAbs_18bit/AbsIQ_min_1by2_reg[16]' (FD) to 'Chn_Estimate_djy/ApproxAbs_18bit/AbsIQ_min_1by2_reg[17]'
+INFO: [Synth 8-3886] merging instance 'data_equalizer_djy/fft_in_i_reg[9]' (FDRE) to 'data_equalizer_djy/fft_in_i_reg[10]'
+INFO: [Synth 8-3886] merging instance 'data_equalizer_djy/fft_in_i_reg[10]' (FDRE) to 'data_equalizer_djy/fft_in_i_reg[11]'
+INFO: [Synth 8-3886] merging instance 'data_equalizer_djy/fft_in_i_reg[11]' (FDRE) to 'data_equalizer_djy/fft_in_i_reg[12]'
+INFO: [Synth 8-3886] merging instance 'data_equalizer_djy/fft_in_i_reg[12]' (FDRE) to 'data_equalizer_djy/fft_in_i_reg[13]'
+INFO: [Synth 8-3886] merging instance 'data_equalizer_djy/fft_in_i_reg[13]' (FDRE) to 'data_equalizer_djy/fft_in_i_reg[14]'
+INFO: [Synth 8-3886] merging instance 'data_equalizer_djy/fft_in_i_reg[14]' (FDRE) to 'data_equalizer_djy/fft_in_i_reg[15]'
+INFO: [Synth 8-3886] merging instance 'data_equalizer_djy/fft_in_i_reg[15]' (FDRE) to 'data_equalizer_djy/fft_in_i_reg[16]'
+INFO: [Synth 8-3886] merging instance 'data_equalizer_djy/fft_in_q_reg[9]' (FDRE) to 'data_equalizer_djy/fft_in_q_reg[16]'
+INFO: [Synth 8-3886] merging instance 'data_equalizer_djy/fft_in_q_reg[10]' (FDRE) to 'data_equalizer_djy/fft_in_q_reg[16]'
+INFO: [Synth 8-3886] merging instance 'data_equalizer_djy/fft_in_q_reg[11]' (FDRE) to 'data_equalizer_djy/fft_in_q_reg[16]'
+INFO: [Synth 8-3886] merging instance 'data_equalizer_djy/fft_in_q_reg[12]' (FDRE) to 'data_equalizer_djy/fft_in_q_reg[16]'
+INFO: [Synth 8-3886] merging instance 'data_equalizer_djy/fft_in_q_reg[13]' (FDRE) to 'data_equalizer_djy/fft_in_q_reg[16]'
+INFO: [Synth 8-3886] merging instance 'data_equalizer_djy/fft_in_q_reg[14]' (FDRE) to 'data_equalizer_djy/fft_in_q_reg[16]'
+INFO: [Synth 8-3886] merging instance 'data_equalizer_djy/fft_in_q_reg[15]' (FDRE) to 'data_equalizer_djy/fft_in_q_reg[16]'
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/dividerin_dividend_q_reg[0]' (FDRE) to 'Chn_Estimate_djy/dividerin_dividend_i_reg[0]'
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/dividerin_dividend_q_reg[1]' (FDRE) to 'Chn_Estimate_djy/dividerin_dividend_i_reg[0]'
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/dividerin_dividend_q_reg[2]' (FDRE) to 'Chn_Estimate_djy/dividerin_dividend_i_reg[0]'
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/dividerin_dividend_q_reg[3]' (FDRE) to 'Chn_Estimate_djy/dividerin_dividend_i_reg[0]'
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/dividerin_dividend_q_reg[4]' (FDRE) to 'Chn_Estimate_djy/dividerin_dividend_i_reg[0]'
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/dividerin_dividend_q_reg[5]' (FDRE) to 'Chn_Estimate_djy/dividerin_dividend_i_reg[0]'
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/dividerin_dividend_q_reg[6]' (FDRE) to 'Chn_Estimate_djy/dividerin_dividend_i_reg[0]'
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/dividerin_dividend_q_reg[7]' (FDRE) to 'Chn_Estimate_djy/dividerin_dividend_i_reg[0]'
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/dividerin_dividend_i_reg[0]' (FDRE) to 'Chn_Estimate_djy/dividerin_dividend_i_reg[1]'
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/dividerin_dividend_i_reg[1]' (FDRE) to 'Chn_Estimate_djy/dividerin_dividend_i_reg[2]'
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/dividerin_dividend_i_reg[2]' (FDRE) to 'Chn_Estimate_djy/dividerin_dividend_i_reg[3]'
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/dividerin_dividend_i_reg[3]' (FDRE) to 'Chn_Estimate_djy/dividerin_dividend_i_reg[4]'
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/dividerin_dividend_i_reg[4]' (FDRE) to 'Chn_Estimate_djy/dividerin_dividend_i_reg[5]'
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/dividerin_dividend_i_reg[5]' (FDRE) to 'Chn_Estimate_djy/dividerin_dividend_i_reg[6]'
+INFO: [Synth 8-3886] merging instance 'Chn_Estimate_djy/dividerin_dividend_i_reg[6]' (FDRE) to 'Chn_Estimate_djy/dividerin_dividend_i_reg[7]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\Chn_Estimate_djy/dividerin_dividend_i_reg[7] )
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:05 ; elapsed = 00:00:10 . Memory (MB): peak = 957.379 ; gain = 384.020
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 957.379 ; gain = 384.020
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 957.379 ; gain = 384.020
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 959.656 ; gain = 386.297
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5365] Flop Chn_Estimate_djy/fft_out_q_d1_reg[17] is being inverted and renamed to Chn_Estimate_djy/fft_out_q_d1_reg[17]_inv.
+INFO: [Synth 8-5365] Flop Chn_Estimate_djy/fft_out_q_d1_reg[16] is being inverted and renamed to Chn_Estimate_djy/fft_out_q_d1_reg[16]_inv.
+INFO: [Synth 8-5365] Flop Chn_Estimate_djy/fft_out_q_d1_reg[15] is being inverted and renamed to Chn_Estimate_djy/fft_out_q_d1_reg[15]_inv.
+INFO: [Synth 8-5365] Flop Chn_Estimate_djy/fft_out_q_d1_reg[14] is being inverted and renamed to Chn_Estimate_djy/fft_out_q_d1_reg[14]_inv.
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 963.992 ; gain = 390.633
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 963.992 ; gain = 390.633
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 963.992 ; gain = 390.633
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 963.992 ; gain = 390.633
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 963.992 ; gain = 390.633
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 963.992 ; gain = 390.633
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++------------+------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name | RTL Name                                 | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++------------+------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|SC_FDE_TOP  | Chn_Estimate_djy/ApproxAbs_18bit/Rdy_reg | 6      | 1     | NO           | NO                 | NO                | 1      | 0       | 
+|SC_FDE_TOP  | Chn_Estimate_djy/ChnEst_ZF_i_d9_reg[17]  | 9      | 18    | YES          | NO                 | YES               | 18     | 0       | 
+|SC_FDE_TOP  | Chn_Estimate_djy/ChnEst_ZF_q_d9_reg[17]  | 9      | 18    | YES          | NO                 | YES               | 18     | 0       | 
+|SC_FDE_TOP  | Noise_Estimate_djy/nd_noise_d6_reg       | 7      | 1     | YES          | NO                 | YES               | 1      | 0       | 
++------------+------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+----------------+----------+
+|      |BlackBox name   |Instances |
++------+----------------+----------+
+|1     |fifo_ow256      |         8|
+|2     |fft_256         |         1|
+|3     |ifft_256        |         1|
+|4     |RAM_ChnEst_MMSE |         1|
+|5     |fft_pilot_real  |         1|
+|6     |fft_pilot_imag  |         1|
+|7     |abs_pilot2      |         1|
+|8     |MUL_FDE         |         4|
+|9     |divider_ChnEst  |         2|
+|10    |squ_abs_ZF      |         1|
+|11    |ComMul_EstNoise |         1|
+|12    |SC_FDE_commul   |         1|
++------+----------------+----------+
+
+Report Cell Usage: 
++------+------------------+------+
+|      |Cell              |Count |
++------+------------------+------+
+|1     |ComMul_EstNoise   |     1|
+|2     |MUL_FDE           |     1|
+|3     |MUL_FDE__4        |     1|
+|4     |MUL_FDE__5        |     1|
+|5     |MUL_FDE__6        |     1|
+|6     |RAM_ChnEst_MMSE   |     1|
+|7     |SC_FDE_commul     |     1|
+|8     |abs_pilot2        |     1|
+|9     |divider_ChnEst    |     1|
+|10    |divider_ChnEst__2 |     1|
+|11    |fft_256           |     1|
+|12    |fft_pilot_imag    |     1|
+|13    |fft_pilot_real    |     1|
+|14    |fifo_ow256        |     1|
+|15    |fifo_ow256__10    |     1|
+|16    |fifo_ow256__11    |     1|
+|17    |fifo_ow256__12    |     1|
+|18    |fifo_ow256__13    |     1|
+|19    |fifo_ow256__14    |     1|
+|20    |fifo_ow256__8     |     1|
+|21    |fifo_ow256__9     |     1|
+|22    |ifft_256          |     1|
+|23    |squ_abs_ZF        |     1|
+|24    |CARRY4            |    85|
+|25    |LUT1              |    65|
+|26    |LUT2              |   337|
+|27    |LUT3              |   261|
+|28    |LUT4              |   198|
+|29    |LUT5              |   249|
+|30    |LUT6              |   285|
+|31    |SRL16E            |    38|
+|32    |FDRE              |  1474|
+|33    |FDSE              |    85|
++------+------------------+------+
+
+Report Instance Areas: 
++------+---------------------+----------------+------+
+|      |Instance             |Module          |Cells |
++------+---------------------+----------------+------+
+|1     |top                  |                |  3784|
+|2     |  Chn_Estimate_djy   |Chn_Estimate    |  2176|
+|3     |    ApproxAbs_18bit  |ApproxAbs_18bit |   476|
+|4     |  Noise_Estimate_djy |Noise_Estimate  |   178|
+|5     |  data_equalizer_djy |data_equalizer  |   695|
+|6     |  data_ow_djy        |data_ow         |   406|
++------+---------------------+----------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 963.992 ; gain = 390.633
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 29 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:06 ; elapsed = 00:00:14 . Memory (MB): peak = 963.992 ; gain = 253.637
+Synthesis Optimization Complete : Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 963.992 ; gain = 390.633
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 85 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 980.125 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+115 Infos, 159 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:20 . Memory (MB): peak = 980.125 ; gain = 687.129
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 980.125 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_2/SC_FDE_TOP.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file SC_FDE_TOP_utilization_synth.rpt -pb SC_FDE_TOP_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Jan 14 20:21:34 2026...

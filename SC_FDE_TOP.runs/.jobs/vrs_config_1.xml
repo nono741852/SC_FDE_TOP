@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="abs_pilot2_synth_1" LaunchDir="C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/abs_pilot2_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="fft_pilot_real_synth_1" LaunchDir="C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/fft_pilot_real_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="fft_pilot_imag_synth_1" LaunchDir="C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/fft_pilot_imag_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="synth_1" LaunchDir="C:/Verilogprj/SC_FDE_TOP/SC_FDE_TOP.runs/synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado">
+		<Parent Id="abs_pilot2_synth_1"/>
+		<Parent Id="fft_pilot_real_synth_1"/>
+		<Parent Id="fft_pilot_imag_synth_1"/>
+	</Run>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+	</Parameters>
+</Runs>
+
